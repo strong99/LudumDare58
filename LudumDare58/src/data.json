@@ -1,0 +1,2112 @@
+{
+  "scenes": [
+    {
+      "name": "library",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 960,
+            "y": 1080
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "library01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ]
+            }
+          },
+          "state": "default",
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "map",
+          "position": {
+            "x": 1172,
+            "y": 584
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "buttonMapInactive.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ],
+              "intervalMs": 100
+            },
+            "active": {
+              "images": [
+                {
+                  "source": "buttonMapActive.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ],
+              "intervalMs": 100
+            }
+          },
+          "state": "default",
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "hover" } ],
+              "then": [
+                {
+                  "type": "state",
+                  "value": "active"
+                }
+              ]
+            },
+            {
+              "on": [ { "type": "blur" } ],
+              "then": [
+                {
+                  "type": "state",
+                  "value": "default"
+                }
+              ]
+            },
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "map"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactFiddle",
+          "position": {
+            "x": 1691,
+            "y": 206
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactFiddle.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactFiddle"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactHorn",
+          "position": {
+            "x": 1562,
+            "y": 227
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactHorn.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactHorn"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactPhone",
+          "position": {
+            "x": 1460,
+            "y": 457
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactPhone.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactPhone"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactThermos",
+          "position": {
+            "x": 1446,
+            "y": 218
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactThermos.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactThermos"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactMoon",
+          "position": {
+            "x": 1590,
+            "y": 443
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactMoon.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactMoon"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactVase",
+          "position": {
+            "x": 1687,
+            "y": 419
+          },
+          "scale": {
+            "x": 0.7,
+            "y": 0.7
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactVase.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactVase"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactToy01",
+          "position": {
+            "x": 1448,
+            "y": 616
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactToy01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactToy01"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactBear",
+          "position": {
+            "x": 1553,
+            "y": 629
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactBear.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactBear"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            },
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactTrain"
+                }
+              ],
+              "then": [ { "type": "hide" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactShield",
+          "position": {
+            "x": 464,
+            "y": 421
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactShield.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactShield"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "artifactTrain",
+          "position": {
+            "x": 1646,
+            "y": 623
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactTrain.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": false,
+          "triggers": [
+            {
+              "on": [
+                {
+                  "type": "collected",
+                  "value": "artifactTrain"
+                }
+              ],
+              "then": [ { "type": "show" } ]
+            }
+          ]
+        },
+        {
+          "name": "npc01",
+          "position": {
+            "x": 286,
+            "y": 741
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "npc01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "startHint"
+                }
+              ]
+            },
+            {
+              "on": [
+                {
+                  "type": "notCollected",
+                  "value": "introduction"
+                }
+              ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "introduction"
+                }
+              ]
+            },
+            {
+              "on": [
+                {
+                  "type": "click"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactFiddle"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactHorn"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactPhone"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactThermos"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactMoon"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactVase"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactToy01"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactBear"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactShield"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactTrain"
+                }
+              ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "outro"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "library01markers",
+          "position": {
+            "x": 938,
+            "y": 539
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "library01markers.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "name": "map",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 520,
+            "y": 432
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "cover.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "map",
+          "position": {
+            "x": 640,
+            "y": 720
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "maps01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "markerScene#1",
+          "position": {
+            "x": 612,
+            "y": 213
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 1.5707963267948966,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "mapMarker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#2",
+          "position": {
+            "x": 952,
+            "y": 249
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": -1.5707963267948966,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "mapMarker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#3",
+          "position": {
+            "x": 369,
+            "y": 390
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "mapMarker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#4",
+          "position": {
+            "x": 793,
+            "y": 504
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "mapMarker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerMap",
+          "position": {
+            "x": 89,
+            "y": 637
+          },
+          "scale": {
+            "x": 0.25,
+            "y": 0.25
+          },
+          "rotation": 2.356194490192345,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "arrow.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "library"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "name": "scene#1",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 1280,
+            "y": 1440
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "cityScene01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "markerSscene#3",
+          "position": {
+            "x": 895,
+            "y": 884
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "scene01marker02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactMoon",
+          "position": {
+            "x": 1283,
+            "y": 647
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactMoon.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactMoon"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactShield",
+          "position": {
+            "x": 1994,
+            "y": 1166
+          },
+          "scale": {
+            "x": 0.4,
+            "y": 0.4
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactShield.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactShield"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactBear",
+          "position": {
+            "x": 1508,
+            "y": 1028
+          },
+          "scale": {
+            "x": 0.3,
+            "y": 0.3
+          },
+          "rotation": 1.5707963267948966,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactBear.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                { "type": "hide" },
+                {
+                  "type": "collect",
+                  "value": "artifactBear"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1467,
+            "y": 1038
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.7
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1494,
+            "y": 1057
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1268,
+            "y": 1133
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 625,
+            "y": 1152
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris03.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1709,
+            "y": 1150
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris03.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1960,
+            "y": 1195
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1574,
+            "y": 1182
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris03.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 2042,
+            "y": 1183
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "position": {
+            "x": 1587,
+            "y": 914
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "scene01marker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "name": "scene#2",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 1280,
+            "y": 1440
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "basement01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "markerScene#2",
+          "position": {
+            "x": 2284,
+            "y": 1322
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0.7853981633974483,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "arrow.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactVase",
+          "position": {
+            "x": 1314,
+            "y": 788
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactVase.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactVase"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactToy01",
+          "position": {
+            "x": 1510,
+            "y": 1225
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactToy01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactToy01"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "name": "scene#3",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 1280,
+            "y": 1440
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "kitchen01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "markerScene#1",
+          "position": {
+            "x": 152,
+            "y": 521
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "scene02marker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#2",
+          "position": {
+            "x": 2425,
+            "y": 1331
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.85
+          },
+          "rotation": 0.4363323129985824,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "arrow.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactThermos",
+          "position": {
+            "x": 1003,
+            "y": 754
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactThermos.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactThermos"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactHorn",
+          "position": {
+            "x": 1984,
+            "y": 1090
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactHorn.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactHorn"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactPhone",
+          "position": {
+            "x": 561,
+            "y": 808
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactPhone.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactPhone"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "artifactFiddle",
+          "position": {
+            "x": 1710,
+            "y": 953
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 1.5707963267948966,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "artifactFiddle.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "collect",
+                  "value": "artifactFiddle"
+                },
+                { "type": "hide" }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 1881,
+            "y": 1178
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "debris",
+          "position": {
+            "x": 453,
+            "y": 845
+          },
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "debris01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "name": "scene#4",
+      "elements": [
+        {
+          "name": "background",
+          "position": {
+            "x": 960,
+            "y": 540
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "marktetplace01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": []
+        },
+        {
+          "name": "npc02",
+          "position": {
+            "x": 973,
+            "y": 763
+          },
+          "scale": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "ghost.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [
+                { "type": "click" },
+                {
+                  "type": "notCollected",
+                  "value": "artifactBear"
+                },
+                {
+                  "type": "notCollected",
+                  "value": "artifactTrain"
+                }
+              ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "findBear"
+                }
+              ]
+            },
+            {
+              "on": [
+                { "type": "click" },
+                {
+                  "type": "collected",
+                  "value": "artifactBear"
+                },
+                {
+                  "type": "notCollected",
+                  "value": "artifactTrain"
+                }
+              ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "foundBear"
+                }
+              ]
+            },
+            {
+              "on": [
+                { "type": "click" },
+                {
+                  "type": "collected",
+                  "value": "artifactTrain"
+                },
+                {
+                  "type": "collected",
+                  "value": "artifactBear"
+                }
+              ],
+              "then": [
+                {
+                  "type": "conversation",
+                  "value": "thankYou"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#3",
+          "position": {
+            "x": 168,
+            "y": 746
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "scene04marker01.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "markerScene#1",
+          "position": {
+            "x": 1724,
+            "y": 446
+          },
+          "scale": {
+            "x": 0.75,
+            "y": 0.75
+          },
+          "rotation": 0,
+          "children": [],
+          "states": {
+            "default": {
+              "images": [
+                {
+                  "source": "scene04marker02.png",
+                  "origin": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                }
+              ]
+            }
+          },
+          "visible": true,
+          "triggers": [
+            {
+              "on": [ { "type": "click" } ],
+              "then": [
+                {
+                  "type": "scene",
+                  "value": "scene#1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "dimension": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 1080
+      }
+    }
+  ],
+  "properties": {},
+  "collection": [],
+  "conversations": {
+    "introduction": [
+      {
+        "speaker": "Traveller",
+        "text": "I heard you collect special items? I've a map of an unknown town in the mountains.."
+      },
+      {
+        "speaker": "Traveller",
+        "text": "It's a very old one, far into forest"
+      },
+      {
+        "speaker": "Traveller",
+        "text": "I've put it on your desk",
+        "actions": [
+          {
+            "type": "collect",
+            "value": "introduction"
+          }
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "speaker": "Traveller",
+        "text": "Amazing you found soo much!"
+      },
+      {
+        "speaker": "Traveller",
+        "text": "Now, how much too buy it all?"
+      },
+      {
+        "speaker": "",
+        "text": "The End"
+      },
+      {
+        "speaker": "",
+        "text": "The End",
+        "actions": [
+          {
+            "type": "exit"
+          }
+        ]
+      }
+    ],
+    "startHint": [
+      {
+        "speaker": "Traveller",
+        "text": "Ah, yes, yes. The map to treasure is on your desk"
+      }
+    ],
+    "findBear": [
+      {
+        "speaker": "Ghost",
+        "text": "* sniff * I lost my bear * sob * boohoo *"
+      }
+    ],
+    "foundBear": [
+      {
+        "speaker": "Ghost",
+        "text": "* sniff * Wha... you found my bear! Teddy! <3"
+      },
+      {
+        "speaker": "Ghost",
+        "text": "Here, I found this.",
+        "actions": [
+          {
+            "type": "collect",
+            "value": "artifactTrain"
+          }
+        ]
+      }
+    ],
+    "thankYou": [
+      {
+        "speaker": "Ghost",
+        "text": "Teddy thanks you! <3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+<template id="stateListTemplate">
+    <li>
+        <header>
+            <input name="name" />
+            <button name="delete">delete</button>
+        </header>
+
+        <label data-property="intervalMs">
+            <span>Interval (ms)</span>
+            <input type="number" name="intervalMs" />
+        </label>
+
+        <label data-property="audio">
+            <span>Audio</span>
+            <input type="text" name="audio" />
+        </label>
+
+        <ul class="images" data-template="#stateImageListTemplate">
+        </ul>
+        <button name="addImage">Add image</button>
+    </li>
+</template>
+
+<template id="triggerListTemplate">
+    <li>
+        <button name="delete">delete</button>
+
+        <ul class="conditions" data-template="#triggerConditionItemTemplate">
+        </ul>
+        <button name="addCondition">Add condition</button>
+
+        <ul class="actions" data-template="#triggerActionItemTemplate">
+        </ul>
+        <button name="addAction">Add action</button>
+    </li>
+</template>
+
+<template id="triggerConditionItemTemplate">
+    <li>
+        <button name="delete">delete</button>
+        <label>
+            <span>type</span>
+            <select name="type">
+                <option value="click">click</option>
+                <option value="hover">hover</option>
+                <option value="blur">blur</option>
+                <option value="stateStarted">state started</option>
+                <option value="stateFinished">state finished</option>
+                <option value="event">event</option>
+                <option value="isSet">is set</option>
+                <option value="notSet">not set</option>
+                <option value="collected">collected</option>
+                <option value="notCollected">not collected</option>
+            </select>
+        </label>
+
+        <label data-property="key">
+            <span>key</span>
+            <input type="text" name="key" />
+        </label>
+
+        <label data-property="value">
+            <span>value</span>
+            <input type="text" name="value" />
+        </label>
+    </li>
+</template>
+
+<template id="triggerActionItemTemplate">
+    <li>
+        <button name="delete">delete</button>
+
+        <label>
+            <span>type</span>
+            <select name="type">
+                <option value="show">show</option>
+                <option value="hide">hide</option>
+                <option value="collect">collect</option>
+                <option value="conversation">conversation</option>
+                <option value="state">state</option>
+                <option value="set">set</option>
+                <option value="unset">unset</option>
+                <option value="event">event</option>
+                <option value="scene">scene</option>
+                <option value="audio">play audio</option>
+            </select>
+        </label>
+
+        <label data-property="key">
+            <span>key</span>
+            <input type="text" name="key" />
+        </label>
+
+        <label data-property="value">
+            <span>value</span>
+            <input type="text" name="value" />
+        </label>
+    </li>
+</template>
+
+<template id="stateImageListTemplate">
+    <li>
+        <label class="text" data-property="source">
+            <span>Source</span>
+            <input type="text" name="source" />
+            <button name="delete">delete</button>
+        </label>
+
+        <label class="vector2" data-property="origin">
+            <span>Origin</span>
+            <label>
+                <span>x</span>
+                <input type="number" name="x" />
+            </label>
+            <label>
+                <span>y</span>
+                <input type="number" name="y" />
+            </label>
+        </label>
+    </li>
+</template>
+
+<template id="templateSceneListItem">
+    <li>
+        <button name="select"></button>
+        <button name="delete">delete</button>
+    </li>
+</template>
+
+<template id="templateSceneTreeItem">
+    <li>
+        <header>
+            <input name="name" />
+            <button name="select">select</button>
+            <button name="delete">delete</button>
+        </header>
+        <ul id="sceneTree" template="#templateSceneTreeItem">
+        </ul>
+    </li>
+</template>
+
+<menu class="scenes">
+    <h1>Scenes</h1>
+    <ul id="scenes" template="#templateSceneListItem">
+    </ul>
+    <button name="createScene">Create</button>
+</menu>
+
+<menu class="sceneTree">
+    <h1>Tree</h1>
+    <ul id="sceneTree" template="#templateSceneTreeItem">
+    </ul>
+</menu>
+
+<dialog id="addImage">
+    <form method="dialog">
+        <h1>Add image</h1>
+        <label>
+            <span>Image path</span>
+            <input type="text" name="imagePath" />
+        </label>
+        <button value="submit" type="submit">Add</button>
+        <button value="cancel" type="submit">Close</button>
+    </form>
+</dialog>
+
+<dialog id="addScene">
+    <form method="dialog">
+        <h1>Add scene</h1>
+        <label>
+            <span>name</span>
+            <input type="text" name="name" />
+        </label>
+        <button value="submit" type="submit">Add</button>
+        <button value="cancel" type="submit">Close</button>
+    </form>
+</dialog>
+
+<dialog id="deleteScene">
+    <form method="dialog">
+        <h1>Delete scene?</h1>
+        <button value="submit" type="submit">Delete</button>
+        <button value="cancel" type="submit">Close</button>
+    </form>
+</dialog>
+
+<dialog id="resetGame">
+    <form method="dialog">
+        <h1>Reset game?</h1>
+        <button value="submit" type="submit">Reset</button>
+        <button value="cancel" type="submit">Close</button>
+    </form>
+</dialog>
+
+<menu class="actions">
+    <button name="image">Image</button>
+    <button name="reset">Reset</button>
+    <button name="save">Save</button>
+    <button name="clip">Clip</button>
+    <button name="goToMenu">Menu</button>
+</menu>
+
+<div id="canvas">
+
+</div>
+
+<div id="edit">
+    <h1>Edit item</h1>
+
+    <label class="text" data-property="name">
+        <span>name</span>
+        <input type="text" name="name" />
+    </label>
+
+    <label class="vector2" data-property="position">
+        <span>position</span>
+        <label>
+            <span>x</span>
+            <input type="number" name="x" />
+        </label>
+        <label>
+            <span>y</span>
+            <input type="number" name="y" />
+        </label>
+    </label>
+
+    <label class="vector2" data-property="scale">
+        <span>scale</span>
+        <label>
+            <span>x</span>
+            <input type="number" name="x" />
+        </label>
+        <label>
+            <span>y</span>
+            <input type="number" name="y" />
+        </label>
+    </label>
+
+    <label class="number" data-property="rotation">
+        <span>rotation</span>
+        <input type="number" name="rotation" />
+    </label>
+
+    <label class="boolean" data-property="visible">
+        <span>visible</span>
+        <input type="checkbox" name="visible" />
+    </label>
+
+    <label class="string" data-property="state">
+        <span>state</span>
+        <input type="text" name="state" />
+    </label>
+
+    <div class="states">
+        <label>states</label>
+        <ul id="states" data-template="#stateListTemplate">
+        </ul>
+        <button name="addState">Add state</button>
+    </div>
+
+    <div class="triggers">
+        <label>triggers</label>
+        <ul id="triggers" data-template="#triggerListTemplate">
+        </ul>
+        <button name="addTrigger">Add trigger</button>
+    </div>
+</div>

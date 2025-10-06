@@ -1,0 +1,29 @@
+[data-state="menuState"] {
+    background-image: url('../../public/cover.png');
+    background-size: cover;
+    background-position: center;
+
+    menu {
+        margin: 0;
+        padding: 0.2em;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+        place-self: safe center;
+        position: relative;
+        box-shadow: white -5px -5px 0, white 5px -5px 0, white 5px 5px 0, white -5px 5px 0;
+        padding: 0.5em;
+        background: white;
+        border: 1px solid;
+
+        button {
+            cursor: pointer;
+        }
+
+        > h1 {
+            margin: 0;
+            padding: 0;
+            border-bottom: 1px solid black;
+        }
+    }
+}
